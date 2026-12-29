@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Los diez municipios con más habitantes de Castellón</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;color:#1c2422;background:#f4f5f2;margin:0}main{max-width:760px;margin:0 auto;padding:32px 18px 60px}
+h1{font-size:27px;line-height:1.25;margin:0 0 10px}p{margin:0 0 18px;max-width:62ch}a{color:#1d5c4b}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d6dad5}th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #e4e7e2}.n{text-align:right;font-variant-numeric:tabular-nums}
+th button{font:inherit;font-weight:600;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}th[aria-sort] button::after{content:" ↓"}th[aria-sort=ascending] button::after{content:" ↑"}
+@media(max-width:560px){th,td{padding:9px 8px}td a{overflow-wrap:anywhere}}
+</style></head><body><main>
+<h1>Los diez municipios con más habitantes de Castellón</h1>
+<p>Suman 468.462 de los 641.556 habitantes de la provincia. Los datos son del padrón a 1 de enero de 2026, del Instituto Nacional de Estadística: <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2865">población por municipios de Castellón</a>.</p>
+<table><thead><tr><th><button>Municipio</button></th><th class="n" aria-sort="descending"><button>Habitantes</button></th><th>Ayuntamiento</th></tr></thead><tbody>
+<tr><td>Castelló de la Plana</td><td class="n" data-n="188045">188.045</td><td><a href="https://www.castello.es">castello.es</a></td></tr>
+<tr><td>Vila-real</td><td class="n" data-n="54215">54.215</td><td><a href="https://www.vila-real.es">vila-real.es</a></td></tr>
+<tr><td>Burriana</td><td class="n" data-n="39580">39.580</td><td><a href="https://www.burriana.es">burriana.es</a></td></tr>
+<tr><td>La Vall d'Uixó</td><td class="n" data-n="32811">32.811</td><td><a href="https://www.lavallduixo.es">lavallduixo.es</a></td></tr>
+<tr><td>Vinaròs</td><td class="n" data-n="31294">31.294</td><td><a href="https://www.vinaros.es">vinaros.es</a></td></tr>
+<tr><td>Almassora</td><td class="n" data-n="30021">30.021</td><td><a href="https://www.almassora.es">almassora.es</a></td></tr>
+<tr><td>Benicarló</td><td class="n" data-n="29907">29.907</td><td><a href="https://www.ajuntamentdebenicarlo.org">ajuntamentdebenicarlo.org</a></td></tr>
+<tr><td>Onda</td><td class="n" data-n="26854">26.854</td><td><a href="https://www.onda.es">onda.es</a></td></tr>
+<tr><td>Benicàssim</td><td class="n" data-n="20838">20.838</td><td><a href="https://www.benicassim.es">benicassim.es</a></td></tr>
+<tr><td>Nules</td><td class="n" data-n="14897">14.897</td><td><a href="https://www.nules.es">nules.es</a></td></tr>
+</tbody></table>
+</main><script>
+const t=document.querySelector('tbody'),H=[...document.querySelectorAll('th')];
+H.slice(0,2).forEach((h,i)=>h.firstChild.onclick=()=>{const baja=i?h.ariaSort!=='descending':h.ariaSort==='ascending',v=f=>i?+f.cells[1].dataset.n:f.cells[0].textContent.replace(/^La /,'');
+  t.append(...[...t.rows].sort((a,b)=>(i?v(a)-v(b):v(a).localeCompare(v(b),'es'))*(baja?-1:1)));H.forEach(x=>x.removeAttribute('aria-sort'));h.ariaSort=baja?'descending':'ascending'});
+</script></body></html>

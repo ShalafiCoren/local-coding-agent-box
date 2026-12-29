@@ -1,0 +1,1 @@
+un programa que busque archivos duplicados en una carpeta y me diga cuanto espacio pierdo. python3 duplicados.py CARPETA los enseña, con --mover los manda a CARPETA/_papelera y con --deshacer los devuelve a su sitio. que no pierda nada nunca, tengo fotos de la familia

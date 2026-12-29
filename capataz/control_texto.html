@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Control de texto.js</title>
+<style>body{font:16px/1.5 sans-serif;margin:0 0 120px;background:#fff;color:#111}section{margin:24px 16px;position:relative;min-height:40px}
+.fija{position:fixed;left:0;right:0;bottom:0;height:60px;background:#222;color:#fff}.caja{position:absolute;background:#eee;border:1px solid #999}
+.solo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}</style></head><body>
+<!-- Lo que empieza por MAL tiene que salir. Lo que empieza por BIEN, no. -->
+<section><a href="#x" style="color:#114">MAL tapado descargar</a><span class="caja" style="left:0;top:0;width:60px;height:24px"></span></section>
+<section style="width:300px"><svg viewBox="0 0 900 60" width="300"><text x="0" y="30" font-size="20">MAL diminuta en svg</text></svg></section>
+<section><svg viewBox="0 0 300 60" width="300"><text x="10" y="30" font-size="16">MAL etiqueta larga encima</text><text x="90" y="32" font-size="16">MAL importe encima</text></svg></section>
+<section><svg viewBox="0 0 300 60" width="300"><text x="10" y="30" font-size="16">MAL tapado por la barra</text><rect x="0" y="12" width="120" height="26" fill="#284"/></svg></section>
+<section style="min-height:70px;background:#333;color:#fff"><b style="position:absolute;left:8px;top:8px;padding:2px 8px;border:1px solid #ccc;border-radius:6px">MAL #01</b><span style="position:absolute;left:10px;top:26px">MAL titulo montado en el numero</span><i style="position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.6));pointer-events:none"></i></section>
+<section style="min-height:70px;background:#333;color:#fff"><b style="position:absolute;left:8px;top:8px;padding:2px 8px;border:1px solid #ccc;border-radius:6px">BIEN #02</b><span style="position:absolute;left:10px;top:44px">BIEN titulo en su sitio</span><i style="position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.6));pointer-events:none"></i></section>
+<section style="width:64px;overflow-wrap:anywhere">MAL partida Gimnasio</section>
+<section><a href="#y" style="color:rgb(0,0,238)">MAL enlace de fabrica</a></section>
+<section style="width:90px;overflow-wrap:anywhere">BIEN una muy larga: electroencefalografista</section>
+<section style="width:120px;overflow-wrap:anywhere">BIEN una ruta: www.ejemplo.es/gimnasio/horarios.html</section>
+<section style="width:200px;overflow-wrap:anywhere">BIEN renglones normales: Comprar pan, llamar a la gestoria y recoger el paquete</section>
+<section><button style="padding:8px 20px;border:1px solid #999">BIEN avisos<b style="position:absolute;top:-8px;left:110px;background:#c00;color:#fff;border-radius:9px;padding:0 6px;font-size:12px">12</b></button></section>
+<section><svg viewBox="0 0 300 60" width="300"><rect x="0" y="8" width="220" height="30" fill="#cde"/><text x="10" y="28" font-size="16">BIEN sobre su barra</text></svg></section>
+<section><label style="position:relative;display:inline-block"><input type="checkbox" style="position:absolute;inset:0;opacity:0;width:100%;height:100%"><span>BIEN casilla invisible</span></label></section>
+<section><span>BIEN con velo transparente</span><div style="position:absolute;inset:0;pointer-events:none"></div></section>
+<section><span>BIEN menu abierto encima</span><div role="menu" class="caja" style="left:0;top:0;width:200px;height:30px;z-index:50">BIEN opcion del menu</div></section>
+<section><span class="solo">BIEN texto solo para lectores</span><h2 style="line-height:1;margin:0;font-size:30px">BIEN titulo apretado</h2><p style="margin:0;line-height:1.1">BIEN subtitulo pegado</p></section>
+<section><div style="height:40px;overflow:auto;border:1px solid #999"><p style="margin:0">BIEN primera linea</p><p style="margin:0">BIEN segunda linea, recortada</p><p style="margin:0">BIEN tercera linea, recortada</p></div><p>BIEN debajo de la lista</p></section>
+<section><div style="opacity:0;position:absolute">BIEN diapositiva apagada</div><div>BIEN diapositiva encendida</div></section>
+<section><details><summary>BIEN resumen</summary><p>BIEN dentro de un details cerrado</p></details><p>BIEN tras el details</p></section>
+<section><button style="position:relative;padding:8px 20px;border:1px solid #999"><span style="position:absolute;inset:0;background:linear-gradient(#fff,#ddd);z-index:-1"></span>BIEN boton con fondo aparte</button></section>
+<p style="margin:16px">BIEN ultimo parrafo, bajo la franja fija al llegar</p>
+<div class="fija">BIEN franja fija</div>
+</body></html>

@@ -1,0 +1,9 @@
+.tema-button { font: bold 18px "Clear Sans", "Helvetica Neue", Arial, sans-serif; padding: 10px 18px; border: 0; border-radius: 3px; background: #8f7a66; color: #f9f6f2; cursor: pointer; }
+.oscuro, .oscuro body { background: #1b1a18; color: #d9d2c7; }
+.oscuro h1.title, .oscuro .important, .oscuro a:not(.restart-button):not(.keep-playing-button):not(.retry-button), .oscuro strong { color: #f3ece1; }
+.oscuro hr { border-color: #3a3733; }
+.oscuro .game-container { background: #35322d; }
+.oscuro .grid-cell { background: rgba(255, 244, 226, .09); }
+.oscuro .score-container, .oscuro .best-container { background: #35322d; color: #fff; }
+.oscuro .game-message { background: rgba(27, 26, 24, .78); color: #f3ece1; }
+.oscuro .tile.tile-2 .tile-inner, .oscuro .tile.tile-4 .tile-inner { color: #4d463e; }

@@ -1,0 +1,1 @@
+un programa que pase las fotos de una carpeta a un tamaño maximo de 1600 pixeles de lado largo y les ponga la fecha en que se hicieron delante del nombre, para subirlas a la web. python3 fotos.py CARPETA SALIDA. las originales ni tocarlas

@@ -1,0 +1,40 @@
+{
+  "_leeme": [
+    "Copia este fichero como modelos.json (o pon su ruta en CAJA_MODELOS) y cambia las fichas por las de tus modelos.",
+    "carpeta: donde estan los .gguf, relativa a este fichero. CAJA_MODELOS_DIR la cambia.",
+    "preferidos: la caja sirve el primero que este en el disco. CAJA_MODELO elige otro.",
+    "Cada ficha: nombre, motor (el llama-server; sin el, CAJA_LLAMA_SERVER), mas (opciones de llama-server), contexto, ranuras, ojos (el mmproj, a mano), imagen_min (0 para no pedir --image-min-tokens) y muestreo.",
+    "Las rutas relativas de motor y ojos van desde la carpeta de los modelos. Un motor sin carpeta se busca en el PATH."
+  ],
+  "carpeta": "modelos",
+  "preferidos": [
+    "gemma-4-12b-it-qat-q4_0.gguf",
+    "un-moe-de-35b.Q4_K_M.gguf"
+  ],
+  "modelos": {
+    "gemma-4-12b-it-qat-q4_0.gguf": {
+      "nombre": "Gemma 4 12B",
+      "mas": "-ngl 99 -ub 1024 -b 2048 -t 4",
+      "contexto": 65536,
+      "ranuras": 1,
+      "muestreo": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0
+      }
+    },
+    "un-moe-de-35b.Q4_K_M.gguf": {
+      "nombre": "Un modelo de mezcla de expertos",
+      "motor": "llama.cpp\\llama-server.exe",
+      "ojos": "ojos\\un-moe-de-35b.mmproj-F16.gguf",
+      "mas": "--spec-type ngram-mod -t 8",
+      "muestreo": {
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0
+      }
+    }
+  }
+}

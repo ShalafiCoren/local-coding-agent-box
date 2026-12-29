@@ -1,0 +1,1 @@
+una web donde arrastre un csv de ventas y me enseñe cuanto he vendido por mes y por producto con graficas, y que pueda filtrar por fechas. arranca con python3 ventas.py en el puerto 8050. los csv me los saca excel

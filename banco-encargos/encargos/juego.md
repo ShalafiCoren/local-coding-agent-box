@@ -1,0 +1,1 @@
+hazme un juego de naves tipo space invaders en un solo archivo juego.html, que se juegue con el teclado y tambien en el movil con el dedo, con niveles cada vez mas dificiles, sonido, vidas, puntos y que guarde el record. que quede chulo

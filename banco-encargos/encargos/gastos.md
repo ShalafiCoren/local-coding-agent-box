@@ -1,0 +1,1 @@
+hazme una web para apuntar mis gastos, con fecha concepto categoria e importe. que se guarde aunque la cierre, que pueda editar y borrar, ver el total del mes y una grafica por categorias, y sacar un csv para abrirlo en excel. que arranque con python3 app.py en el puerto 8000

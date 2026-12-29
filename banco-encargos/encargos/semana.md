@@ -1,0 +1,1 @@
+una pagina semana.html para organizarme la semana, con los dias y tareas que pueda apuntar, mover arrastrando de un dia a otro, marcar como hechas y borrar. que se guarde y que vaya bien en el movil tambien

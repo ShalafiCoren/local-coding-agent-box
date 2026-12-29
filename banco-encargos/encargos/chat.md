@@ -1,0 +1,1 @@
+hazme un chat para hablar con el modelo que tengo en este ordenador. que pueda tener varias conversaciones y que se guarden, que vea como va escribiendo, y poder copiar una respuesta o pedirle que conteste otra vez. que arranque con python3 app.py en el puerto 8000
